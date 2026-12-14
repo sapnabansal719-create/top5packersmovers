@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://top5packersmovers.in/sitemap.xml
