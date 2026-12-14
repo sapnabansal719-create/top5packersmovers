@@ -66,10 +66,10 @@
         "url": "https://top5packersmovers.in/",
         "logo": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='58' fill='%230f2942'/%3E%3Ctext x='60' y='65' text-anchor='middle' font-family='Arial,sans-serif' font-size='11' font-weight='700' fill='%23ffffff'%3ETop5packersmovers%3C/text%3E%3C/svg%3E",
         "sameAs": [
-  "https://www.facebook.com/top5packersmovers.in",
-  "https://x.com/Top5packersin",
-  "https://www.youtube.com/@Top5PackersMovers-in"
-    ]
+          "https://www.facebook.com/top5packersmovers.in",
+          "https://x.com/Top5packersin",
+          "https://www.youtube.com/@Top5PackersMovers-in"
+        ],
         "contactPoint": {
           "@type": "ContactPoint",
           "telephone": "+91-7009609889",
@@ -157,6 +157,8 @@
       --amber-400: #fbbf24;
       --amber-100: #fef3c7;
       --orange-700: #c2410c;
+      --red-800: #991b1b;
+      --red-50: #fef2f2;
       --green-800: #065f46;
       --green-700: #047857;
       --green-50: #ecfdf5;
@@ -209,7 +211,7 @@
 
     /* Header */
     .site-header { position: sticky; top: 0; z-index: 90; background: var(--white); border-bottom: 1px solid var(--slate-200); box-shadow: var(--shadow-sm); }
-    .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 70px; gap: 14px; }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 70px; gap: 12px; }
     .brand-link { display: inline-flex; align-items: center; text-decoration: none; flex-shrink: 0; }
     .nav-toggle { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--slate-200); background: var(--white); color: var(--navy-900); cursor: pointer; }
     .primary-nav { display: none; position: absolute; top: 70px; left: 0; right: 0; background: var(--white); border-bottom: 1px solid var(--slate-200); box-shadow: var(--shadow-md); padding: 16px; flex-direction: column; gap: 10px; }
@@ -219,12 +221,12 @@
     .nav-links a:hover { background: var(--slate-100); color: var(--navy-900); }
     .header-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
 
-    @media (min-width: 980px) {
+    @media (min-width: 1060px) {
       .nav-toggle { display: none; }
-      .primary-nav { display: flex; position: static; flex-direction: row; align-items: center; justify-content: flex-end; border: 0; box-shadow: none; padding: 0; flex: 1; gap: 14px; }
-      .nav-links { flex-direction: row; align-items: center; gap: 4px; }
-      .nav-links a { padding: 8px 10px; font-size: 0.92rem; }
-      .header-actions { margin-top: 0; }
+      .primary-nav { display: flex; position: static; flex-direction: row; align-items: center; justify-content: flex-end; border: 0; box-shadow: none; padding: 0; flex: 1; gap: 10px; }
+      .nav-links { flex-direction: row; align-items: center; gap: 2px; }
+      .nav-links a { padding: 7px 8px; font-size: 0.87rem; white-space: nowrap; }
+      .header-actions { margin-top: 0; flex-shrink: 0; }
     }
 
     /* Search Bar */
@@ -262,6 +264,7 @@
     .form-control { width: 100%; min-height: 44px; padding: 9px 12px; border: 1.5px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; font-family: inherit; color: var(--slate-900); background: var(--white); }
     .form-control:focus { border-color: var(--navy-900); }
     .form-submit-row { margin-top: 14px; display: grid; gap: 10px; }
+    .legal-consent-note { margin: 8px 0 0; font-size: 0.78rem; line-height: 1.45; color: var(--slate-600); }
     .quote-result { margin-top: 14px; padding: 14px; border-radius: 8px; background: var(--green-50); border: 1px solid #a7f3d0; color: var(--slate-900); font-size: 0.9rem; }
     .quote-result[hidden] { display: none; }
     .quote-error { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; font-size: 0.88rem; font-weight: 600; }
@@ -338,6 +341,17 @@
     .faq-panel-inner { overflow: hidden; }
     .faq-panel-inner p { margin: 0; padding: 0 18px 16px; color: var(--slate-700); font-size: 0.95rem; }
 
+    /* Partner KYC & Legal Trust Hub */
+    .trust-hub-grid { display: grid; grid-template-columns: 1fr; gap: 22px; align-items: stretch; }
+    @media (min-width: 820px) { .trust-hub-grid { grid-template-columns: 1.15fr 0.85fr; } }
+    .hub-card { background: var(--white); border: 1px solid var(--slate-200); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between; }
+    .hub-card.partner-box { border-top: 5px solid var(--amber-400); }
+    .hub-card.safety-box { background: var(--red-50); border-color: #fecaca; border-top: 5px solid var(--red-800); }
+    .hub-card h3 { font-size: 1.25rem; margin: 0 0 10px; color: var(--navy-900); }
+    .hub-card.safety-box h3 { color: var(--red-800); }
+    .hub-card p { margin: 0 0 10px; color: var(--slate-700); font-size: 0.94rem; }
+    .hub-links-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+
     /* Footer */
     .site-footer { background: var(--navy-950); color: #e2e8f0; padding-block: 52px 28px; }
     .footer-top-grid { display: grid; grid-template-columns: 1fr; gap: 28px; padding-bottom: 32px; border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
@@ -380,7 +394,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Top5packersmovers Home">
-        <svg width="248" height="44" viewBox="0 0 248 44" role="img" aria-labelledby="brandLogoTitle">
+        <svg width="240" height="44" viewBox="0 0 248 44" role="img" aria-labelledby="brandLogoTitle">
           <title id="brandLogoTitle">Top5packersmovers - Verified Movers Company Comparison</title>
           <circle cx="22" cy="22" r="20" fill="#0f2942" stroke="#f59e0b" stroke-width="2.5"/>
           <path d="M11 23h13v-8H11v8zm13-5h5l3 3v2h-8v-5z" fill="#fbbf24"/>
@@ -401,16 +415,18 @@
 
       <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
         <ul class="nav-links">
-          <li><a href="#rate-calculator">Rate Calculator</a></li>
+          <li><a href="#rate-calculator">Calculator</a></li>
           <li><a href="#verification">7-Step Check</a></li>
-          <li><a href="#services">Verified Movers</a></li>
-          <li><a href="#price-charts">Price Charts</a></li>
-          <li><a href="#pack-game">Pack Game</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#price-charts">Rates</a></li>
           <li><a href="#faqs">FAQs</a></li>
           <li><a href="#citywise-directory">Cities</a></li>
+          <li><a href="/about-us">About</a></li>
+          <li><a href="/contact-us">Contact</a></li>
         </ul>
         <div class="header-actions">
-          <a class="btn btn-primary btn-sm" href="#quote-form-box">Get 3 Moving Quotes</a>
+          <a class="btn btn-outline btn-sm" href="/list-your-company">List Company</a>
+          <a class="btn btn-primary btn-sm" href="#quote-form-box">Get 3 Quotes</a>
         </div>
       </nav>
     </div>
@@ -426,7 +442,7 @@
             <circle cx="11" cy="11" r="8"/>
             <line x1="21" y1="21" x2="16.65" y2="16.65"/>
           </svg>
-          <input class="search-input" type="search" id="citySearchInput" placeholder="Search city (Chandigarh, Mohali, Panchkula, Bathinda, Ludhiana, Shimla) or service..." autocomplete="off">
+          <input class="search-input" type="search" id="citySearchInput" placeholder="Search city (Chandigarh, Mohali, Panchkula, Bathinda, Ludhiana, Shimla) or Terms/KYC..." autocomplete="off">
         </div>
         <button type="submit" class="btn btn-navy btn-sm">Search</button>
       </form>
@@ -534,6 +550,9 @@
             <div class="form-submit-row">
               <button type="submit" class="btn btn-whatsapp">Get 3 Moving Quotes on WhatsApp</button>
             </div>
+            <p class="legal-consent-note">
+              By submitting, you agree to our <a href="/terms-and-conditions">Terms &amp; Conditions</a> &amp; <a href="/privacy-policy">Privacy Policy</a>. Top5packersmovers is a directory only; verify original GSTIN/Bilty before paying.
+            </p>
 
             <div id="quoteError" class="quote-error" role="alert" hidden></div>
             <div id="quoteResult" class="quote-result" role="status" aria-live="polite" hidden></div>
@@ -607,7 +626,7 @@
               <!-- Dynamically populated -->
             </ul>
             <p style="margin: 0 0 14px; font-size: 0.88rem; color: #065f46;">
-              &#10003; Includes standard multi-layer packing, skilled loading/unloading labor, and transport.
+              &#10003; Includes standard multi-layer packing, skilled loading/unloading labor, and transport. Subject to <a href="/terms-and-conditions">Terms &amp; Conditions</a>.
             </p>
             <a class="btn btn-whatsapp" id="calcWhatsAppCta" href="#" target="_blank" rel="noopener noreferrer">
               <span>&#128172; GET 3 QUOTES ON WHATSAPP</span>
@@ -644,7 +663,7 @@
           <article class="step-card">
             <span class="step-num">Step 2</span>
             <p class="card-title">Background Checked &#10003;</p>
-            <p class="step-desc">Physical office verification, owner KYC, and crew background screening for dependable home and office relocation.</p>
+            <p class="step-desc">Physical office front photo check, cancelled cheque, owner KYC, and crew background screening for dependable home and office relocation.</p>
           </article>
           <article class="step-card">
             <span class="step-num">Step 3</span>
@@ -1021,6 +1040,52 @@
         </div>
       </div>
     </section>
+
+    <!-- NEW SECTION: PARTNER KYC ONBOARDING & LEGAL SAFETY HUB -->
+    <section class="section" id="partner-legal-hub" aria-labelledby="hubHeading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">For Packers &amp; Customers</span>
+          <h2 id="hubHeading">Company Onboarding, Safety Rules &amp; Portal Policies</h2>
+          <p class="section-subtitle">Register your moving company with mandatory KYC or review our transparent liability and privacy policies before booking.</p>
+        </div>
+
+        <div class="trust-hub-grid">
+          <article class="hub-card partner-box">
+            <div>
+              <h3>&#128666; Are You a Packers &amp; Movers Company? List With Us</h3>
+              <p>
+                Join Top5packersmovers.in to receive local, domestic, bike &amp; car shifting leads across Punjab, Haryana, Himachal Pradesh, and Chandigarh Tricity.
+              </p>
+              <p>
+                <strong>Mandatory KYC Documents:</strong> 15-Digit Active GSTIN + GST PDF, PAN Card, Company Cancelled Cheque, Aadhaar Card, and Real Office Front Image (<strong>AI-generated/fake office images lead to permanent account deletion</strong>).
+              </p>
+            </div>
+            <div class="hub-links-row">
+              <a class="btn btn-primary" href="/list-your-company">List Your Company (Submit KYC) &rarr;</a>
+              <a class="btn btn-outline" href="/contact-us">Contact Support Desk</a>
+            </div>
+          </article>
+
+          <article class="hub-card safety-box">
+            <div>
+              <h3>&#9888;&#65039; Important Customer &amp; Mover Liability Notice</h3>
+              <p>
+                <strong>Top5packersmovers.in</strong> is strictly an independent directory and comparison portal. We do not own trucks or directly execute moves.
+              </p>
+              <p>
+                In any case of <strong>fraud (<em>dhokha</em>), payment dispute, damage, or transit risk (<em>jokhim</em>)</strong>, <strong>only the Customer and/or the respective Packer &amp; Mover are personally responsible &mdash; NOT Top5packersmovers.in.</strong> Always verify original GSTIN, physical office, and Bilty (LR) before paying.
+              </p>
+            </div>
+            <div class="hub-links-row">
+              <a class="btn btn-navy btn-sm" href="/terms-and-conditions">Terms &amp; Conditions</a>
+              <a class="btn btn-outline btn-sm" href="/privacy-policy">Privacy Policy</a>
+              <a class="btn btn-outline btn-sm" href="/about-us">About Us</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Footer with Social Media & CLEAN URLs (No .html) -->
@@ -1065,10 +1130,12 @@
             <li><a href="#quote-form-box">Get 3 Moving Quotes</a></li>
             <li><a href="#rate-calculator">Shifting Rate Calculator</a></li>
             <li><a href="#verification">7-Step Verification</a></li>
-            <li><a href="#services">Verified Movers Categories</a></li>
             <li><a href="#price-charts">Local &amp; Domestic Price Charts</a></li>
-            <li><a href="#pack-game">Truck Packing Mini-Game</a></li>
-            <li><a href="#faqs">22 Relocation FAQs</a></li>
+            <li><a href="/list-your-company">List Your Company (Mover KYC)</a></li>
+            <li><a href="/about-us">About Us</a></li>
+            <li><a href="/contact-us">Contact Us &amp; Support</a></li>
+            <li><a href="/terms-and-conditions">Terms and Conditions</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
           </ul>
         </div>
 
@@ -1225,7 +1292,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p><span class="disclaimer-label" style="color:#fbbf24;">Disclaimer:</span> Top5packersmovers is an independent Verified Movers Company comparison and moving inquiry platform. We do not operate moving trucks directly; all Local Shifting Price Chart, Domestic Shifting Price Chart, and Bike And Car Transportation Price Chart figures are estimated market ranges subject to pre-move survey, goods volume, packaging grade, floor/lift access, route terrain, GST, and transit insurance.</p>
+        <p><span class="disclaimer-label" style="color:#fbbf24;">Disclaimer:</span> Top5packersmovers.in is strictly an independent online directory and comparison portal. We do not operate moving trucks directly. Any fraud (<em>dhokha</em>), financial dispute, damage, or transit risk (<em>jokhim</em>) is solely between the Customer and the independent Packer &amp; Mover. Read our <a href="/terms-and-conditions" style="color:#fbbf24;">Terms &amp; Conditions</a> and <a href="/privacy-policy" style="color:#fbbf24;">Privacy Policy</a>.</p>
         <p>&copy; 2026 Top5packersmovers. All rights reserved.</p>
       </div>
     </div>
@@ -1264,7 +1331,7 @@
 
         primaryNav.querySelectorAll("a").forEach(function (link) {
           link.addEventListener("click", function () {
-            if (window.innerWidth < 980) {
+            if (window.innerWidth < 1060) {
               navToggle.setAttribute("aria-expanded", "false");
               primaryNav.classList.remove("is-open");
             }
@@ -1279,6 +1346,11 @@
 
       var quickShortcuts = [
         { label: "Shifting Rate Calculator (KM & Load Type)", href: "#rate-calculator" },
+        { label: "List Your Company (Mandatory Mover KYC)", href: "/list-your-company" },
+        { label: "Terms and Conditions (Zero Liability Rules)", href: "/terms-and-conditions" },
+        { label: "Privacy Policy (Customer & Mover Data)", href: "/privacy-policy" },
+        { label: "About Us — Top5packersmovers.in", href: "/about-us" },
+        { label: "Contact Us & Grievance Desk", href: "/contact-us" },
         { label: "Local Shifting Price Chart", href: "#price-charts" },
         { label: "Domestic Shifting Price Chart", href: "#price-charts" },
         { label: "Bike And Car Transportation Price Chart", href: "#price-charts" },
@@ -1403,18 +1475,15 @@
           var minPrice = 0, maxPrice = 0;
 
           if (kmVal <= 35) {
-            // Local Move
             minPrice = invData.baseMin;
             maxPrice = invData.baseMax;
           } else {
-            // Intercity Move (Base packaging & labor + Distance * rate)
             var distanceMin = kmVal * invData.kmRateMin;
             var distanceMax = kmVal * invData.kmRateMax;
             minPrice = invData.baseMin + distanceMin;
             maxPrice = invData.baseMax + distanceMax;
           }
 
-          // Modifier for Part Load vs Personal Load
           var loadTypeName = "Personal Load / Direct Load (Dedicated Truck)";
           if (loadType === "part_load") {
             loadTypeName = "Part Load / Sharing Load (Shared Truck)";
@@ -1424,7 +1493,6 @@
             }
           }
 
-          // Round to nearest 100
           minPrice = Math.round(minPrice / 100) * 100;
           maxPrice = Math.round(maxPrice / 100) * 100;
 
